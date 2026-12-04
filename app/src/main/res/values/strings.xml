@@ -3,8 +3,8 @@
     <string name="cards.label.card_number_sample" ditto_api_id="cards.label.card-number-sample">Card No.</string>
     <string name="cards.label.expiration_sample" ditto_api_id="cards.label.expiration-sample">Expiration</string>
     <string name="cards.offer_sample" ditto_api_id="cards.offer-sample">See personalized recommendations and offers.</string>
-    <string name="errors.offline.description_sample" ditto_api_id="errors.offline.description-sample">Sorry, we couldn’t [what the user was trying to do]. Please try again in a few minutes.</string>
-    <string name="errors.offline.header_sample" ditto_api_id="errors.offline.header-sample">Error [what user was trying to do]</string>
+    <string name="errors.offline.description_sample" ditto_api_id="errors.offline.description-sample">An unexpected error has occurred. Please try again later.</string>
+    <string name="errors.offline.header_sample" ditto_api_id="errors.offline.header-sample">Oops! Something went wrong</string>
     <string name="home.budget_feedback.description_sample" ditto_api_id="home.budget-feedback.description-sample">You\'re well within all of your budgets. </string>
     <string name="home.budget_feedback.header_sample" ditto_api_id="home.budget-feedback.header-sample">🎉 Excellent work!</string>
     <string name="home.cta.create_budget_sample" ditto_api_id="home.cta.create-budget-sample">Create a new budget</string>
