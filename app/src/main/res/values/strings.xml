@@ -2,7 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="cards.label.card_number_sample" ditto_api_id="cards.label.card-number-sample">Card No.</string>
     <string name="cards.label.expiration_sample" ditto_api_id="cards.label.expiration-sample">Expiration</string>
-    <string name="cards.offer_sample" ditto_api_id="cards.offer-sample">See personalized recommendations and offers.</string>
+    <string name="cards.offer_sample" ditto_api_id="cards.offer-sample">See your personalized recomendations and ofers.</string>
     <string name="errors.offline.description_sample" ditto_api_id="errors.offline.description-sample">An unexpected error has occurred. Please try again later.</string>
     <string name="errors.offline.header_sample" ditto_api_id="errors.offline.header-sample">Oops! Something went wrong</string>
     <string name="home.budget_feedback.description_sample" ditto_api_id="home.budget-feedback.description-sample">You\'re well within all of your budgets. </string>
