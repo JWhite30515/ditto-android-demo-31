@@ -6,7 +6,7 @@
     <string name="errors.offline.description_sample" ditto_api_id="errors.offline.description-sample">Sorry, we couldn’t [what the user was trying to do]. Please try again in a few minutes.</string>
     <string name="errors.offline.header_sample" ditto_api_id="errors.offline.header-sample">Error [what user was trying to do]</string>
     <string name="home.budget_feedback.description_sample" ditto_api_id="home.budget-feedback.description-sample">You\'re crushing it!! All budgets are looking good.</string>
-    <string name="home.budget_feedback.header_sample" ditto_api_id="home.budget-feedback.header-sample">🎉 Excellent work!</string>
+    <string name="home.budget_feedback.header_sample" ditto_api_id="home.budget-feedback.header-sample">Your doing amazing, keep it up!!!</string>
     <string name="home.cta.create_budget_sample" ditto_api_id="home.cta.create-budget-sample">Make Budget</string>
     <string name="home.cta.request_payment_sample" ditto_api_id="home.cta.request-payment-sample">Request money</string>
     <string name="home.cta.send_payment_sample" ditto_api_id="home.cta.send-payment-sample">Send Funds</string>
